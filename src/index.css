@@ -1,0 +1,55 @@
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+/* ── Dark theme (default) ── */
+:root {
+  --bg-base: #1e1e2e;
+  --bg-sidebar: #181825;
+  --bg-panel: #24243e;
+  --bg-toolbar: #1e1e38;
+  --bg-code: #12121f;
+  --border: #313155;
+  --text-primary: #cdd6f4;
+  --text-muted: #6c7086;
+  --accent: #89b4fa;
+  --accent-hover: #74c7ec;
+  --green: #a6e3a1;
+  --red: #f38ba8;
+  --yellow: #f9e2af;
+  --sidebar-width: 260px;
+  --font-mono: 'JetBrains Mono', 'Fira Code', 'Cascadia Code', monospace;
+}
+
+/* ── Light theme overrides ── */
+[data-theme="light"] {
+  --bg-base: #eff1f5;
+  --bg-sidebar: #e6e9ef;
+  --bg-panel: #ffffff;
+  --bg-toolbar: #dce0e8;
+  --bg-code: #e8eaf0;
+  --border: #ccd0da;
+  --text-primary: #4c4f69;
+  --text-muted: #8c8fa1;
+  --accent: #1e66f5;
+  --accent-hover: #04a5e5;
+  --green: #257a1d;
+  --red: #c01c3a;
+  --yellow: #b58000;
+}
+
+html, body, #root {
+  height: 100%;
+  width: 100%;
+  overflow: hidden;
+}
+
+body {
+  font-family: Inter, system-ui, sans-serif;
+  background: var(--bg-base);
+  color: var(--text-primary);
+  font-size: 14px;
+  -webkit-font-smoothing: antialiased;
+}

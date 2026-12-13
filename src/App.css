@@ -1,0 +1,756 @@
+/* ── Layout ── */
+.app-layout {
+  display: flex;
+  height: 100vh;
+  width: 100vw;
+  overflow: hidden;
+  background: var(--bg-base);
+}
+
+/* ── Sidebar ── */
+.sidebar {
+  width: var(--sidebar-width);
+  min-width: var(--sidebar-width);
+  background: var(--bg-sidebar);
+  border-right: 1px solid var(--border);
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+.sidebar-header {
+  padding: 16px 12px 8px;
+  border-bottom: 1px solid var(--border);
+  flex-shrink: 0;
+}
+
+.app-title {
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: var(--accent);
+  letter-spacing: 0.04em;
+  margin-bottom: 10px;
+}
+
+/* ── Challenge Nav ── */
+.challenge-nav {
+  flex: 1;
+  overflow-y: auto;
+  padding: 8px 0;
+}
+
+.tier-group {
+  margin-bottom: 4px;
+}
+
+.tier-label {
+  font-size: 0.68rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--text-muted);
+  padding: 6px 12px 4px;
+  border-left: 3px solid transparent;
+}
+
+.challenge-nav ul {
+  list-style: none;
+}
+
+.nav-item {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  width: 100%;
+  padding: 5px 12px;
+  background: none;
+  border: none;
+  color: var(--text-primary);
+  font-size: 0.82rem;
+  cursor: pointer;
+  text-align: left;
+  border-radius: 4px;
+  transition: background 0.15s;
+}
+
+.nav-item:hover {
+  background: rgba(137, 180, 250, 0.08);
+}
+
+.nav-item.active {
+  background: rgba(137, 180, 250, 0.18);
+  color: var(--accent);
+  font-weight: 600;
+}
+
+.nav-num {
+  color: var(--text-muted);
+  font-size: 0.75rem;
+  min-width: 28px;
+  font-family: var(--font-mono);
+}
+
+/* Completion badge shown on the right of each solved nav item */
+.nav-badge {
+  margin-left: auto;
+  padding: 1px 5px;
+  font-size: 0.68rem;
+  font-weight: 700;
+  line-height: 1.4;
+  border-radius: 3px;
+  background: rgba(166, 227, 161, 0.15);
+  color: var(--green);
+  border: 1px solid rgba(166, 227, 161, 0.35);
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
+/* ── Progress Bar ── */
+.progress-bar-wrapper {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.progress-bar-track {
+  flex: 1;
+  height: 6px;
+  background: var(--border);
+  border-radius: 3px;
+  overflow: hidden;
+}
+
+.progress-bar-fill {
+  height: 100%;
+  background: var(--accent);
+  border-radius: 3px;
+  transition: width 0.3s ease;
+}
+
+.progress-label {
+  font-size: 0.72rem;
+  color: var(--text-muted);
+  white-space: nowrap;
+}
+
+/* ── Main area ── */
+.main-area {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  gap: 0;
+}
+
+.panel {
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+/* Challenge info panel (top half) */
+.challenge-info-panel {
+  flex: 0 0 auto;
+  max-height: 40%;
+  border-bottom: 1px solid var(--border);
+  background: var(--bg-panel);
+  overflow-y: auto;
+  padding: 16px 20px;
+  gap: 12px;
+}
+
+/* Editor panel (bottom half) */
+.editor-panel {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+.editor-toolbar {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 8px 12px;
+  background: var(--bg-toolbar);
+  border-bottom: 1px solid var(--border);
+  flex-shrink: 0;
+}
+
+.editor-output-split {
+  flex: 1;
+  display: flex;
+  overflow: hidden;
+}
+
+.code-editor-wrapper {
+  flex: 1;
+  overflow: hidden;
+}
+
+/* Monaco editor fills the wrapper via automaticLayout + height="100%" on the Editor component */
+
+/* ── Challenge Panel ── */
+.challenge-header {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 8px;
+}
+
+.challenge-header h2 {
+  font-size: 1rem;
+  font-weight: 600;
+}
+
+.tier-badge {
+  font-size: 0.7rem;
+  font-weight: 700;
+  padding: 2px 8px;
+  border-radius: 999px;
+  color: #1e1e2e;
+  white-space: nowrap;
+}
+
+.challenge-description {
+  font-size: 0.88rem;
+  line-height: 1.6;
+  color: var(--text-primary);
+  white-space: pre-wrap;
+}
+
+.expected-output-block h3 {
+  font-size: 0.78rem;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--text-muted);
+  margin-bottom: 6px;
+}
+
+.expected-output {
+  background: var(--bg-code);
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  padding: 10px 14px;
+  font-family: var(--font-mono);
+  font-size: 0.85rem;
+  color: var(--green);
+  white-space: pre;
+  overflow-x: auto;
+}
+
+.language-notes {
+  font-size: 0.82rem;
+  color: var(--text-muted);
+  background: rgba(137, 180, 250, 0.06);
+  border-left: 3px solid var(--accent);
+  padding: 8px 12px;
+  border-radius: 0 4px 4px 0;
+}
+
+/* ── Language Picker ── */
+.language-picker {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.language-picker label {
+  font-size: 0.8rem;
+  color: var(--text-muted);
+}
+
+.language-picker select {
+  background: var(--bg-base);
+  color: var(--text-primary);
+  border: 1px solid var(--border);
+  border-radius: 4px;
+  padding: 4px 8px;
+  font-size: 0.82rem;
+  cursor: pointer;
+}
+
+/* ── Run Button ── */
+.run-btn {
+  padding: 5px 16px;
+  background: var(--accent);
+  color: #1e1e2e;
+  border: none;
+  border-radius: 4px;
+  font-size: 0.82rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background 0.15s;
+}
+
+.run-btn:hover:not(:disabled) {
+  background: var(--accent-hover);
+}
+
+.run-btn:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+/* ── Output Panel ── */
+.output-panel {
+  flex: 0 0 40%;
+  display: flex;
+  flex-direction: column;
+  background: var(--bg-code);
+  border-left: 1px solid var(--border);
+  overflow: hidden;
+}
+
+/* Status bar — base */
+.output-status-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 5px 12px;
+  font-size: 0.78rem;
+  font-weight: 600;
+  background: var(--bg-toolbar);
+  border-bottom: 1px solid var(--border);
+  color: var(--text-muted);
+  flex-shrink: 0;
+}
+
+/* Status bar — colour variants */
+.output-status-bar.accepted {
+  background: rgba(166, 227, 161, 0.10);
+  border-bottom-color: rgba(166, 227, 161, 0.3);
+  color: var(--green);
+}
+
+.output-status-bar.error {
+  background: rgba(243, 139, 168, 0.10);
+  border-bottom-color: rgba(243, 139, 168, 0.3);
+  color: var(--red);
+}
+
+.output-status-bar.tle {
+  background: rgba(249, 226, 175, 0.10);
+  border-bottom-color: rgba(249, 226, 175, 0.3);
+  color: var(--yellow);
+}
+
+.output-status-bar.other {
+  color: var(--text-primary);
+}
+
+/* Stats (time + memory) shown on the right of the status bar */
+.output-stats {
+  display: flex;
+  gap: 12px;
+  font-weight: 400;
+  font-size: 0.75rem;
+  color: var(--text-muted);
+  margin-left: auto;
+  padding-left: 16px;
+}
+
+/* Compiler / runtime error block */
+.output-error {
+  flex-shrink: 0;
+  max-height: 40%;
+  padding: 10px 12px;
+  font-family: var(--font-mono);
+  font-size: 0.80rem;
+  color: var(--red);
+  background: rgba(243, 139, 168, 0.05);
+  border-bottom: 1px solid rgba(243, 139, 168, 0.2);
+  overflow: auto;
+  white-space: pre-wrap;
+  word-break: break-word;
+}
+
+/* Standard output */
+.output-content {
+  flex: 1;
+  padding: 12px;
+  font-family: var(--font-mono);
+  font-size: 0.82rem;
+  color: var(--text-primary);
+  overflow: auto;
+  white-space: pre;
+}
+
+/* Empty / hint text */
+.output-hint {
+  display: block;
+  padding: 16px 12px;
+  font-size: 0.82rem;
+  color: var(--text-muted);
+}
+
+/* Running state */
+.output-panel.running .output-status-bar {
+  color: var(--accent);
+}
+
+@keyframes pulse-opacity {
+  0%, 100% { opacity: 1; }
+  50%       { opacity: 0.4; }
+}
+
+.output-running-label {
+  animation: pulse-opacity 1.2s ease-in-out infinite;
+}
+
+/* ── Honor Buttons ── */
+.honor-buttons {
+  display: flex;
+  gap: 10px;
+  margin-top: 4px;
+}
+
+.honor-btn {
+  padding: 6px 16px;
+  border-radius: 4px;
+  border: 1px solid var(--border);
+  font-size: 0.82rem;
+  font-weight: 600;
+  cursor: pointer;
+  background: transparent;
+  transition: all 0.15s;
+}
+
+.honor-btn.got-it {
+  color: var(--green);
+  border-color: var(--green);
+}
+
+.honor-btn.got-it.active,
+.honor-btn.got-it:hover {
+  background: var(--green);
+  color: #1e1e2e;
+}
+
+.honor-btn.not-yet {
+  color: var(--text-muted);
+  border-color: var(--border);
+}
+
+.honor-btn.not-yet.active,
+.honor-btn.not-yet:hover {
+  background: var(--border);
+  color: var(--text-primary);
+}
+
+/* ── Sidebar title row + controls ── */
+.sidebar-title-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 10px;
+}
+
+.sidebar-controls {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+/* ── Icon buttons (theme toggle, about) ── */
+.icon-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 28px;
+  height: 28px;
+  border: none;
+  border-radius: 4px;
+  background: transparent;
+  color: var(--text-muted);
+  cursor: pointer;
+  font-size: 1rem;
+  transition: background 0.15s, color 0.15s;
+}
+
+.icon-btn:hover {
+  background: rgba(137, 180, 250, 0.1);
+  color: var(--text-primary);
+}
+
+/* ── Font size controls (in toolbar) ── */
+.font-controls {
+  display: flex;
+  align-items: center;
+  gap: 2px;
+  margin-left: auto;
+}
+
+.font-size-label {
+  font-size: 0.72rem;
+  color: var(--text-muted);
+  min-width: 32px;
+  text-align: center;
+  user-select: none;
+}
+
+/* ── Hamburger (mobile only, hidden on desktop) ── */
+.mobile-menu-btn {
+  display: none;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  border: none;
+  border-radius: 4px;
+  background: transparent;
+  color: var(--text-muted);
+  font-size: 1.2rem;
+  cursor: pointer;
+  flex-shrink: 0;
+}
+
+/* ── Mobile sidebar overlay ── */
+.mobile-overlay {
+  display: none;
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.55);
+  z-index: 100;
+}
+
+/* ── About modal ── */
+.about-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.6);
+  z-index: 200;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.about-modal {
+  background: var(--bg-panel);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 28px 32px;
+  max-width: 460px;
+  width: 90%;
+  position: relative;
+  box-shadow: 0 12px 40px rgba(0, 0, 0, 0.5);
+}
+
+.about-modal h2 {
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: var(--accent);
+  margin-bottom: 12px;
+}
+
+.about-modal p {
+  font-size: 0.88rem;
+  line-height: 1.65;
+  color: var(--text-primary);
+  margin-bottom: 8px;
+}
+
+.about-modal p:last-of-type {
+  margin-bottom: 0;
+  color: var(--text-muted);
+  font-size: 0.82rem;
+}
+
+.about-close {
+  position: absolute;
+  top: 12px;
+  right: 14px;
+  background: none;
+  border: none;
+  font-size: 1.1rem;
+  color: var(--text-muted);
+  cursor: pointer;
+  line-height: 1;
+  padding: 4px;
+  border-radius: 3px;
+  transition: color 0.15s;
+}
+
+.about-close:hover {
+  color: var(--text-primary);
+}
+
+/* ── Error Boundary fallback ── */
+.error-boundary-fallback {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+  gap: 12px;
+  background: var(--bg-base);
+  color: var(--text-primary);
+  padding: 32px;
+  text-align: center;
+}
+
+.error-boundary-fallback h2 {
+  font-size: 1.2rem;
+  color: var(--red);
+}
+
+.error-boundary-fallback p {
+  font-size: 0.88rem;
+  color: var(--text-muted);
+  max-width: 400px;
+}
+
+.error-boundary-fallback button {
+  padding: 7px 20px;
+  background: var(--accent);
+  color: #1e1e2e;
+  border: none;
+  border-radius: 4px;
+  font-size: 0.85rem;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+/* ── Mobile responsive ── */
+@media (max-width: 767px) {
+  .mobile-menu-btn {
+    display: flex;
+  }
+
+  .mobile-overlay.open {
+    display: block;
+  }
+
+  .sidebar {
+    position: fixed;
+    left: 0;
+    top: 0;
+    height: 100%;
+    z-index: 110;
+    transform: translateX(-100%);
+    transition: transform 0.25s ease;
+  }
+
+  .sidebar.mobile-open {
+    transform: translateX(0);
+  }
+
+  .main-area {
+    width: 100%;
+  }
+
+  .editor-output-split {
+    flex-direction: column;
+  }
+
+  .output-panel {
+    flex: 0 0 45%;
+    border-left: none;
+    border-top: 1px solid var(--border);
+  }
+}
+
+/* ── Editor left column (editor + stdin stacked) ── */
+.editor-left-col {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  border-right: 1px solid var(--border);
+}
+
+/* ── Stdin panel ── */
+.stdin-panel {
+  flex-shrink: 0;
+  display: flex;
+  flex-direction: column;
+  border-top: 1px solid var(--border);
+  background: var(--bg-toolbar);
+  min-height: 90px;
+  max-height: 130px;
+}
+
+.stdin-label {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 4px 10px;
+  font-size: 0.72rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--text-muted);
+  border-bottom: 1px solid var(--border);
+  flex-shrink: 0;
+}
+
+.stdin-hint {
+  font-weight: 400;
+  text-transform: none;
+  letter-spacing: 0;
+  font-size: 0.70rem;
+  color: var(--text-muted);
+  opacity: 0.7;
+}
+
+.stdin-textarea {
+  flex: 1;
+  resize: none;
+  border: none;
+  outline: none;
+  background: transparent;
+  color: var(--text-primary);
+  font-family: var(--font-mono);
+  font-size: 0.82rem;
+  padding: 6px 10px;
+  line-height: 1.5;
+}
+
+.stdin-textarea::placeholder {
+  color: var(--text-muted);
+  opacity: 0.5;
+}
+
+/* ── Output panel toolbar (clear button) ── */
+.output-toolbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 4px 10px;
+  background: var(--bg-toolbar);
+  border-bottom: 1px solid var(--border);
+  flex-shrink: 0;
+}
+
+.output-toolbar-label {
+  font-size: 0.72rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--text-muted);
+}
+
+.clear-btn {
+  padding: 2px 10px;
+  background: transparent;
+  border: 1px solid var(--border);
+  border-radius: 3px;
+  color: var(--text-muted);
+  font-size: 0.75rem;
+  cursor: pointer;
+  transition: background 0.15s, color 0.15s, border-color 0.15s;
+}
+
+.clear-btn:hover {
+  background: rgba(243, 139, 168, 0.1);
+  border-color: var(--red);
+  color: var(--red);
+}
+
+/* ── Mobile overrides ── */
+@media (max-width: 767px) {
+  .editor-left-col {
+    border-right: none;
+    border-bottom: 1px solid var(--border);
+  }
+}

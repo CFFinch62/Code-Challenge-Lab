@@ -1,0 +1,453 @@
+[
+  {
+    "number": 1,
+    "tier": 1,
+    "title": "Hello, World!",
+    "description": "Write a program that prints exactly one line.",
+    "stdin": "",
+    "expected_output": "Hello, World!",
+    "language_notes": "Every language has its own syntax — DISPLAY in COBOL, PRINT in BASIC, (display ...) in Scheme, say in Logo, Put_Line in Ada. This challenge is about getting the language running."
+  },
+  {
+    "number": 2,
+    "tier": 1,
+    "title": "Personal Greeting",
+    "description": "Read a name from stdin and print a greeting.",
+    "stdin": "Alice",
+    "expected_output": "Hello, Alice!",
+    "language_notes": ""
+  },
+  {
+    "number": 3,
+    "tier": 1,
+    "title": "Four Operations",
+    "description": "Read two integers from stdin (one per line). Print the results of all four arithmetic operations.",
+    "stdin": "14\n28",
+    "expected_output": "14 + 28 = 42\n14 - 28 = -14\n14 * 28 = 392\n14 / 28 = 0.5",
+    "language_notes": "Integer division rounding varies by language — close enough is fine on the honor system. The key is showing all four operations."
+  },
+  {
+    "number": 4,
+    "tier": 1,
+    "title": "FizzBuzz",
+    "description": "For numbers 1 through 30: print Fizz if divisible by 3, Buzz if divisible by 5, FizzBuzz if both, otherwise the number. One item per line.",
+    "stdin": "",
+    "expected_output": "1\n2\nFizz\n4\nBuzz\nFizz\n7\n8\nFizz\nBuzz\n11\nFizz\n13\n14\nFizzBuzz\n16\n17\nFizz\n19\nBuzz\nFizz\n22\n23\nFizz\nBuzz\n26\nFizz\n28\n29\nFizzBuzz",
+    "language_notes": ""
+  },
+  {
+    "number": 5,
+    "tier": 1,
+    "title": "Sum 1 to N",
+    "description": "Calculate the sum of all integers from 1 to 100 using a loop (not the formula).",
+    "stdin": "",
+    "expected_output": "The sum of 1 to 100 is 5050",
+    "language_notes": ""
+  },
+  {
+    "number": 6,
+    "tier": 1,
+    "title": "Fibonacci Sequence",
+    "description": "Print the first 10 Fibonacci numbers, space-separated on one line.",
+    "stdin": "",
+    "expected_output": "1 1 2 3 5 8 13 21 34 55",
+    "language_notes": ""
+  },
+  {
+    "number": 7,
+    "tier": 1,
+    "title": "Factorial",
+    "description": "Calculate 10! using a loop.",
+    "stdin": "",
+    "expected_output": "10! = 3628800",
+    "language_notes": ""
+  },
+  {
+    "number": 8,
+    "tier": 1,
+    "title": "Reverse a String",
+    "description": "Reverse the string \"Hello, World!\" without using a built-in reverse function.",
+    "stdin": "",
+    "expected_output": "!dlroW ,olleH",
+    "language_notes": "Work with a character array or buffer in Assembly and COBOL."
+  },
+  {
+    "number": 9,
+    "tier": 1,
+    "title": "Count Vowels",
+    "description": "Count the vowels (a, e, i, o, u — case insensitive) in: \"The quick brown fox jumps over the lazy dog\"",
+    "stdin": "",
+    "expected_output": "Vowels: 11",
+    "language_notes": ""
+  },
+  {
+    "number": 10,
+    "tier": 1,
+    "title": "Temperature Table",
+    "description": "Convert these Celsius values to Fahrenheit: -40, 0, 20, 37, 100.\nFormula: F = C × 9/5 + 32",
+    "stdin": "",
+    "expected_output": "-40 C = -40.0 F\n0 C = 32.0 F\n20 C = 68.0 F\n37 C = 98.6 F\n100 C = 212.0 F",
+    "language_notes": ""
+  },
+  {
+    "number": 11,
+    "tier": 2,
+    "title": "Multiplication Table",
+    "description": "Print the 12×12 multiplication table. Each row is 12 numbers separated by spaces.",
+    "stdin": "",
+    "expected_output": "1 2 3 4 5 6 7 8 9 10 11 12\n2 4 6 8 10 12 14 16 18 20 22 24\n3 6 9 12 15 18 21 24 27 30 33 36\n4 8 12 16 20 24 28 32 36 40 44 48\n5 10 15 20 25 30 35 40 45 50 55 60\n6 12 18 24 30 36 42 48 54 60 66 72\n7 14 21 28 35 42 49 56 63 70 77 84\n8 16 24 32 40 48 56 64 72 80 88 96\n9 18 27 36 45 54 63 72 81 90 99 108\n10 20 30 40 50 60 70 80 90 100 110 120\n11 22 33 44 55 66 77 88 99 110 121 132\n12 24 36 48 60 72 84 96 108 120 132 144",
+    "language_notes": ""
+  },
+  {
+    "number": 12,
+    "tier": 2,
+    "title": "Countdown",
+    "description": "Count down from 10 to 1, one number per line, then print \"Blast off!\"",
+    "stdin": "",
+    "expected_output": "10\n9\n8\n7\n6\n5\n4\n3\n2\n1\nBlast off!",
+    "language_notes": ""
+  },
+  {
+    "number": 13,
+    "tier": 2,
+    "title": "Prime Numbers",
+    "description": "Print all prime numbers up to 50, space-separated.\nImplement the primality check yourself — no library functions.",
+    "stdin": "",
+    "expected_output": "2 3 5 7 11 13 17 19 23 29 31 37 41 43 47",
+    "language_notes": ""
+  },
+  {
+    "number": 14,
+    "tier": 2,
+    "title": "Greatest Common Divisor",
+    "description": "Find the GCD of two pairs using the Euclidean algorithm.",
+    "stdin": "",
+    "expected_output": "GCD(48, 18) = 6\nGCD(100, 75) = 25",
+    "language_notes": ""
+  },
+  {
+    "number": 15,
+    "tier": 2,
+    "title": "Power Without Operator",
+    "description": "Calculate these powers using only a loop — no **, ^, or pow() built-in.",
+    "stdin": "",
+    "expected_output": "2^10 = 1024\n3^5 = 243\n5^4 = 625",
+    "language_notes": ""
+  },
+  {
+    "number": 16,
+    "tier": 2,
+    "title": "Star Triangle",
+    "description": "Print a right-aligned triangle of stars with height 7.",
+    "stdin": "",
+    "expected_output": "      *\n     **\n    ***\n   ****\n  *****\n ******\n*******",
+    "language_notes": ""
+  },
+  {
+    "number": 17,
+    "tier": 2,
+    "title": "Palindrome Checker",
+    "description": "Check whether each of these is a palindrome: 12321, 12345, racecar, hello",
+    "stdin": "",
+    "expected_output": "12321 is a palindrome\n12345 is not a palindrome\nracecar is a palindrome\nhello is not a palindrome",
+    "language_notes": ""
+  },
+  {
+    "number": 18,
+    "tier": 2,
+    "title": "Diamond Pattern",
+    "description": "Print a diamond with a maximum width of 9 stars.",
+    "stdin": "",
+    "expected_output": "    *\n   ***\n  *****\n *******\n*********\n *******\n  *****\n   ***\n    *",
+    "language_notes": ""
+  },
+  {
+    "number": 19,
+    "tier": 2,
+    "title": "Sum of Digits",
+    "description": "Calculate the sum of all digits of the number 9876543210.",
+    "stdin": "",
+    "expected_output": "Sum of digits of 9876543210 = 45",
+    "language_notes": ""
+  },
+  {
+    "number": 20,
+    "tier": 2,
+    "title": "Number to Words",
+    "description": "Convert the numbers 1 through 12 to their English word equivalents.",
+    "stdin": "",
+    "expected_output": "1 = one\n2 = two\n3 = three\n4 = four\n5 = five\n6 = six\n7 = seven\n8 = eight\n9 = nine\n10 = ten\n11 = eleven\n12 = twelve",
+    "language_notes": ""
+  },
+  {
+    "number": 21,
+    "tier": 3,
+    "title": "Bubble Sort",
+    "description": "Sort this list using bubble sort — implement the algorithm yourself, no library sort:\n[64, 34, 25, 12, 22, 11, 90]",
+    "stdin": "",
+    "expected_output": "Unsorted: 64 34 25 12 22 11 90\nSorted:   11 12 22 25 34 64 90",
+    "language_notes": ""
+  },
+  {
+    "number": 22,
+    "tier": 3,
+    "title": "Min, Max, and Average",
+    "description": "Find the minimum, maximum, and average of [4, 8, 15, 16, 23, 42] without using built-in min/max functions.",
+    "stdin": "",
+    "expected_output": "Min: 4\nMax: 42\nAverage: 18.0",
+    "language_notes": ""
+  },
+  {
+    "number": 23,
+    "tier": 3,
+    "title": "Word Frequency",
+    "description": "Count the frequency of each word in: \"to be or not to be that is the question\"\nPrint results in alphabetical order.",
+    "stdin": "",
+    "expected_output": "be: 2\nis: 1\nnot: 1\nor: 1\nquestion: 1\nthat: 1\nthe: 1\nto: 2",
+    "language_notes": ""
+  },
+  {
+    "number": 24,
+    "tier": 3,
+    "title": "Remove Duplicates",
+    "description": "Remove duplicates from [4, 7, 2, 4, 9, 7, 1, 2, 8] while preserving the original order of first appearances.",
+    "stdin": "",
+    "expected_output": "4 7 2 9 1 8",
+    "language_notes": ""
+  },
+  {
+    "number": 25,
+    "tier": 3,
+    "title": "Stack",
+    "description": "Implement a stack from scratch. Push the numbers 1 through 5. Pop twice. Show the top.",
+    "stdin": "",
+    "expected_output": "Stack after pushing 1 to 5: 1 2 3 4 5\nPopped: 5\nPopped: 4\nTop of stack: 3\nStack now: 1 2 3",
+    "language_notes": ""
+  },
+  {
+    "number": 26,
+    "tier": 3,
+    "title": "Binary Search",
+    "description": "Implement binary search. Search for 7 and for 6 in the sorted list: [1, 3, 5, 7, 9, 11, 13, 15]",
+    "stdin": "",
+    "expected_output": "7 found at index 3\n6 not found",
+    "language_notes": ""
+  },
+  {
+    "number": 27,
+    "tier": 3,
+    "title": "Caesar Cipher",
+    "description": "Encode \"Hello, World!\" with ROT13 (shift of 13). Then decode it back.\nNon-letters are unchanged.",
+    "stdin": "",
+    "expected_output": "Encoded: Uryyb, Jbeyq!\nDecoded: Hello, World!",
+    "language_notes": ""
+  },
+  {
+    "number": 28,
+    "tier": 3,
+    "title": "Queue",
+    "description": "Implement a queue from scratch. Enqueue A, B, C, D. Dequeue twice. Show the front.",
+    "stdin": "",
+    "expected_output": "Queue after enqueuing A B C D: A B C D\nDequeued: A\nDequeued: B\nFront of queue: C\nQueue now: C D",
+    "language_notes": ""
+  },
+  {
+    "number": 29,
+    "tier": 3,
+    "title": "Merge Sorted Lists",
+    "description": "Merge [1, 3, 5, 7, 9] and [2, 4, 6, 8, 10] into one sorted list without using a sort function.",
+    "stdin": "",
+    "expected_output": "1 2 3 4 5 6 7 8 9 10",
+    "language_notes": ""
+  },
+  {
+    "number": 30,
+    "tier": 3,
+    "title": "Run-Length Encoding",
+    "description": "Encode the string \"AAABBBCCDDDDEE\" using run-length encoding, then decode it back.",
+    "stdin": "",
+    "expected_output": "Encoded: 3A3B2C4D2E\nDecoded: AAABBBCCDDDDEE",
+    "language_notes": ""
+  },
+  {
+    "number": 31,
+    "tier": 4,
+    "title": "Towers of Hanoi",
+    "description": "Print the moves to solve Towers of Hanoi for 3 disks, moving from peg A to peg C using B as helper.",
+    "stdin": "",
+    "expected_output": "Move disk 1 from A to C\nMove disk 2 from A to B\nMove disk 1 from C to B\nMove disk 3 from A to C\nMove disk 1 from B to A\nMove disk 2 from B to C\nMove disk 1 from A to C",
+    "language_notes": ""
+  },
+  {
+    "number": 32,
+    "tier": 4,
+    "title": "Pascal's Triangle",
+    "description": "Print Pascal's Triangle for 8 rows.",
+    "stdin": "",
+    "expected_output": "1\n1 1\n1 2 1\n1 3 3 1\n1 4 6 4 1\n1 5 10 10 5 1\n1 6 15 20 15 6 1\n1 7 21 35 35 21 7 1",
+    "language_notes": ""
+  },
+  {
+    "number": 33,
+    "tier": 4,
+    "title": "Permutations",
+    "description": "Print all permutations of the string \"ABC\" in lexicographic (alphabetical) order.",
+    "stdin": "",
+    "expected_output": "ABC\nACB\nBAC\nBCA\nCAB\nCBA",
+    "language_notes": ""
+  },
+  {
+    "number": 34,
+    "tier": 4,
+    "title": "Roman Numerals — Decode",
+    "description": "Convert these Roman numerals to integers: XIV, XLII, MCMXCIX, MMXXVI",
+    "stdin": "",
+    "expected_output": "XIV = 14\nXLII = 42\nMCMXCIX = 1999\nMMXXVI = 2026",
+    "language_notes": ""
+  },
+  {
+    "number": 35,
+    "tier": 4,
+    "title": "Roman Numerals — Encode",
+    "description": "Convert these integers to Roman numerals: 14, 42, 1999, 2026",
+    "stdin": "",
+    "expected_output": "14 = XIV\n42 = XLII\n1999 = MCMXCIX\n2026 = MMXXVI",
+    "language_notes": ""
+  },
+  {
+    "number": 36,
+    "tier": 4,
+    "title": "Merge Sort",
+    "description": "Sort [38, 27, 43, 3, 9, 82, 10] using a recursive merge sort implementation.",
+    "stdin": "",
+    "expected_output": "Unsorted: 38 27 43 3 9 82 10\nSorted: 3 9 10 27 38 43 82",
+    "language_notes": ""
+  },
+  {
+    "number": 37,
+    "tier": 4,
+    "title": "Longest Common Substring",
+    "description": "Find the longest common contiguous substring of \"HELLO WORLD\" and \"WORLD PEACE\".",
+    "stdin": "",
+    "expected_output": "Longest common substring: \"WORLD\" (length 5)",
+    "language_notes": ""
+  },
+  {
+    "number": 38,
+    "tier": 4,
+    "title": "Expression Evaluator",
+    "description": "Implement an arithmetic expression evaluator with correct operator precedence (+, -, *, /) and parentheses. Evaluate these three expressions.",
+    "stdin": "",
+    "expected_output": "2 + 3 * 4 = 14\n10 - 2 * 3 + 1 = 5\n(8 + 2) * 5 = 50",
+    "language_notes": "This is a genuine recursive descent parsing challenge in every language."
+  },
+  {
+    "number": 39,
+    "tier": 4,
+    "title": "Flatten Nested Structure",
+    "description": "Given a nested structure equivalent to [1, [2, [3, 4], 5], [6, 7], 8], print all values in order.\nRepresent nesting however your language allows (nested arrays, recursive calls, linked structures).",
+    "stdin": "",
+    "expected_output": "1 2 3 4 5 6 7 8",
+    "language_notes": ""
+  },
+  {
+    "number": 40,
+    "tier": 4,
+    "title": "Perfect Numbers",
+    "description": "A perfect number equals the sum of its proper divisors.\nFind all perfect numbers up to 1000.",
+    "stdin": "",
+    "expected_output": "Perfect numbers up to 1000:\n6\n28\n496",
+    "language_notes": ""
+  },
+  {
+    "number": 41,
+    "tier": 5,
+    "title": "Spiral Matrix",
+    "description": "Fill a 5×5 grid with numbers 1–25 in clockwise spiral order, then print it.\nEach number is right-aligned in a 2-character field, separated by spaces.",
+    "stdin": "",
+    "expected_output": " 1  2  3  4  5\n16 17 18 19  6\n15 24 25 20  7\n14 23 22 21  8\n13 12 11 10  9",
+    "language_notes": "Natural in Python and Lua. Awkward in Forth and Assembly. Logo users: try it as a drawn spiral instead!"
+  },
+  {
+    "number": 42,
+    "tier": 5,
+    "title": "Fibonacci with Memoization",
+    "description": "Compute fib(35) using memoization or dynamic programming.\nNaive recursion will be too slow in most languages.",
+    "stdin": "",
+    "expected_output": "fib(35) = 9227465",
+    "language_notes": "Natural in Scheme (memoize macro) and Python (dict/lru_cache). Interesting contrast: Lisp's elegant memoization vs. an explicit hashtable in Pascal or Ada."
+  },
+  {
+    "number": 43,
+    "tier": 5,
+    "title": "Higher-Order Functions from Scratch",
+    "description": "Implement map, filter, and reduce/fold yourself — no built-ins.\nApply them to [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]:\n• map: multiply each by 2\n• filter: keep only even numbers\n• reduce: sum all elements",
+    "stdin": "",
+    "expected_output": "Map (double):  2 4 6 8 10 12 14 16 18 20\nFilter (even): 2 4 6 8 10\nReduce (sum):  55",
+    "language_notes": "Natural in Scheme and Lisp. A genuine struggle in COBOL and Assembly. The contrast is the whole point."
+  },
+  {
+    "number": 44,
+    "tier": 5,
+    "title": "RPN Calculator",
+    "description": "Implement a Reverse Polish Notation calculator.\nEvaluate: 5 1 2 + 4 * + 3 -",
+    "stdin": "",
+    "expected_output": "Result: 14",
+    "language_notes": "Natural in Forth — it literally IS RPN. Every other language is imitating it."
+  },
+  {
+    "number": 45,
+    "tier": 5,
+    "title": "Matrix Multiplication",
+    "description": "Multiply matrix A (2×3) by matrix B (3×2):\nA = [[1,2,3],[4,5,6]]\nB = [[7,8],[9,10],[11,12]]",
+    "stdin": "",
+    "expected_output": "58 64\n139 154",
+    "language_notes": "Natural in Fortran (designed for numerical array work). Notice how array handling differs dramatically across languages."
+  },
+  {
+    "number": 46,
+    "tier": 5,
+    "title": "Linked List",
+    "description": "Implement a singly linked list from scratch. Insert nodes 1 through 5.\nPrint the list. Reverse it in-place. Print again.",
+    "stdin": "",
+    "expected_output": "List:     1 -> 2 -> 3 -> 4 -> 5 -> NULL\nReversed: 5 -> 4 -> 3 -> 2 -> 1 -> NULL",
+    "language_notes": "Natural in Pascal (pointers) and Ada. In Lisp, cons cells ARE linked lists. Painful in COBOL and Fortran — that's the lesson."
+  },
+  {
+    "number": 47,
+    "tier": 5,
+    "title": "Mini Lisp Evaluator",
+    "description": "Parse and evaluate these S-expressions (prefix notation arithmetic).\nImplement a parser — don't use eval.",
+    "stdin": "",
+    "expected_output": "(+ 1 2) = 3\n(* 3 4) = 12\n(+ (* 2 3) (- 10 4)) = 12",
+    "language_notes": "In Lisp/Scheme, eval makes this one line — but write the parser anyway! For every other language, this is an exercise in recursive descent parsing."
+  },
+  {
+    "number": 48,
+    "tier": 5,
+    "title": "Binary Tree Traversal",
+    "description": "Build this binary tree and print all three traversals:\n     4\n    / \\\n   2   6\n  / \\ / \\\n 1  3 5  7",
+    "stdin": "",
+    "expected_output": "Preorder:  4 2 1 3 6 5 7\nInorder:   1 2 3 4 5 6 7\nPostorder: 1 3 2 5 7 6 4",
+    "language_notes": "Natural in Lisp (a tree is a list of lists), Scheme, Python. Requires explicit struct/record definitions in Pascal, Ada, and COBOL."
+  },
+  {
+    "number": 49,
+    "tier": 5,
+    "title": "Formatted Business Report",
+    "description": "Generate a formatted quarterly sales report from hardcoded data.\nCommission is 10% of sales. Match the output format exactly.",
+    "stdin": "",
+    "expected_output": "================================\n   QUARTERLY SALES REPORT\n================================\nNAME            SALES  COMMISSION\n--------------------------------\nAlice         5000.00      500.00\nBob           3200.00      320.00\nCarol         7800.00      780.00\n--------------------------------\nTOTAL        16000.00     1600.00\n================================",
+    "language_notes": "Natural in COBOL — this is literally what it was invented for. Straightforward in Fortran. Surprisingly verbose in Lisp and Scheme."
+  },
+  {
+    "number": 50,
+    "tier": 5,
+    "title": "Quine",
+    "description": "Write a program that prints its own complete source code — exactly, character for character.\nThis is called a quine.",
+    "stdin": "",
+    "expected_output": "[Your program's own source code]",
+    "language_notes": "There is no single expected output — it's different for every language and every solution. The honor system is everything: does your program's output match what you typed? A Python quine is 1–2 lines. A COBOL quine is a minor feat of engineering. A Lisp quine is a philosophical statement."
+  }
+]
+

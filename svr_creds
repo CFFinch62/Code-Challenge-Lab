@@ -1,0 +1,34 @@
+
+server ip: 209.46.127.177
+
+root pw : L7CTriJnuae7Eu
+
+un: chuck
+pw: Fr@gi11idaeS0ftw@re
+
+Judge0:
+
+REDIS PW: fzrKm3hWbdCez3yFpqaMnqgKSkFhggMh
+
+POSTGRES PW: WRr3tsgtLBBkXvPFLABnLEjZYm37yKfK
+
+API Token: 14a863b867c9eaaf97b3a24b9adfe20973c1e69a99d8ccba4b1cd0b16aeb7a9c
+
+ommands to Remember:
+
+# Check status
+sudo docker compose -f /opt/judge0/docker-compose.yml ps
+
+# Stop Judge0
+sudo docker compose -f /opt/judge0/docker-compose.yml down
+
+# Start Judge0
+sudo docker compose -f /opt/judge0/docker-compose.yml up -d
+
+# View logs
+sudo docker compose -f /opt/judge0/docker-compose.yml logs server
+
+In your React app, your Judge0 API base URL will be:
+```
+https://judge0.fragilliadesoftware.com
+
